@@ -1,0 +1,18 @@
+[
+null,
+{"id":1,"expanded":true,"name":"鹈鹕镇","order":1,"parentId":0,"scrollX":1695.111111111111,"scrollY":1308.888888888889},
+{"id":2,"expanded":true,"name":"旅馆 1F","order":5,"parentId":1,"scrollX":2485.090909090909,"scrollY":1524},
+{"id":3,"expanded":false,"name":"旅馆 2F","order":6,"parentId":2,"scrollX":759.3333333333334,"scrollY":465.6666666666667},
+{"id":4,"expanded":false,"name":"武器商店","order":3,"parentId":1,"scrollX":1139,"scrollY":698.5},
+{"id":5,"expanded":false,"name":"遗迹","order":14,"parentId":0,"scrollX":1131,"scrollY":739.5},
+{"id":6,"expanded":false,"name":"森林","order":15,"parentId":0,"scrollX":1131,"scrollY":741.5},
+{"id":7,"expanded":false,"name":"护甲商店","order":4,"parentId":1,"scrollX":1139,"scrollY":698.5},
+{"id":8,"expanded":false,"name":"城堡 1F","order":10,"parentId":1,"scrollX":1131,"scrollY":1221.5},
+{"id":9,"expanded":false,"name":"宅邸","order":7,"parentId":1,"scrollX":1131,"scrollY":1221.5},
+{"id":10,"expanded":false,"name":"民居 1","order":8,"parentId":1,"scrollX":1139,"scrollY":698.5},
+{"id":11,"expanded":false,"name":"民居 2","order":9,"parentId":1,"scrollX":2733.6,"scrollY":1676.3999999999999},
+{"id":12,"expanded":false,"name":"杂货店","order":2,"parentId":1,"scrollX":1139,"scrollY":698.5},
+{"id":13,"expanded":false,"name":"小村民居 1F","order":11,"parentId":8,"scrollX":2733.6,"scrollY":1676.3999999999999},
+{"id":14,"expanded":false,"name":"小村民居 2F","order":12,"parentId":13,"scrollX":832,"scrollY":640},
+{"id":15,"expanded":false,"name":"转移空间","order":13,"parentId":1,"scrollX":2733.6,"scrollY":1676.3999999999999}
+]
